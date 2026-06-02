@@ -1,2 +1,93 @@
-﻿  main.cpp
-  RaylibTemplate.vcxproj -> C:\Users\koyan\source\repos\RaylibTemplate\x64\Debug\RaylibTemplate.exe
+﻿  EnemyBullet.cpp
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\EnemyBullet.cpp(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\EnemyBullet.cpp(4,5): error C2059: 構文エラー: ':'
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\EnemyBullet.cpp(4,22): error C2059: 構文エラー: '文字列'
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\EnemyBullet.cpp(6,1): error C2143: 構文エラー: ';' が '{' の前にありません。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\EnemyBullet.cpp(6,1): error C2447: '{': 対応する関数ヘッダーがありません (旧形式の仮引数リスト?)
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\EnemyBullet.cpp(30,24): error C2601: 'EnemyBullet::getRect': ローカル関数の定義が正しくありません。
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\EnemyBullet.cpp(26,1):
+      この行に含まれる '{' に対応するものがありません
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\EnemyBullet.cpp(26,1): error C1075: '{': 一致するトークンが見つかりませんでした
+  Game.cpp
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.hpp(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'src/Game.cpp' をコンパイルしています)
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.hpp(33,40): error C2065: 'pos_': 定義されていない識別子です。
+  (ソース ファイル 'src/Game.cpp' をコンパイルしています)
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(81,14): error C2065: 'bullet': 定義されていない識別子です。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(81,24): error C2065: 'bullet': 定義されていない識別子です。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(88,36): error C2065: 'bullet': 定義されていない識別子です。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(93,17): error C2065: 'bullet': 定義されていない識別子です。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(116,63): error C2039: 'getRect': 'Player' のメンバーではありません
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.hpp(18,7):
+      'Player' の宣言を確認してください
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(116,17): error C2660: 'CheckCollisionRecs': 関数に 1 個の引数を指定できません。
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\raylib\include\raylib.h(1305,12):
+      'CheckCollisionRecs' の宣言を確認してください
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(116,17):
+      引数リスト '(Rectangle)' を一致させようとしているとき
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(130,12): error C2601: 'Game::checkEndCondition': ローカル関数の定義が正しくありません。
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(73,1):
+      この行に含まれる '{' に対応するものがありません
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(152,12): error C2601: 'Game::restart': ローカル関数の定義が正しくありません。
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(73,1):
+      この行に含まれる '{' に対応するものがありません
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(170,12): error C2601: 'Game::loseLife': ローカル関数の定義が正しくありません。
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(73,1):
+      この行に含まれる '{' に対応するものがありません
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(179,12): error C2601: 'Game::render': ローカル関数の定義が正しくありません。
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(73,1):
+      この行に含まれる '{' に対応するものがありません
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Game.cpp(73,1): error C1075: '{': 一致するトークンが見つかりませんでした
+  main.cpp
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\main.cpp(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\main.cpp(41,5): error C2065: 'game': 定義されていない識別子です。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\main.cpp(41,22): error C2065: 'game': 定義されていない識別子です。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\main.cpp(46,9): error C2065: 'game': 定義されていない識別子です。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\main.cpp(51,13): error C2065: 'game': 定義されていない識別子です。
+  Player.cpp
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.hpp(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'src/Player.cpp' をコンパイルしています)
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.hpp(33,40): error C2065: 'pos_': 定義されていない識別子です。
+  (ソース ファイル 'src/Player.cpp' をコンパイルしています)
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(6,5): error C2059: 構文エラー: ':'
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(6,22): error C2059: 構文エラー: '文字列'
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(8,12): error C2143: 構文エラー: ';' が '{' の前にありません。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(8,12): error C2143: 構文エラー: ')' が ';' の前にありません。
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(8,12): error C2447: '{': 対応する関数ヘッダーがありません (旧形式の仮引数リスト?)
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(8,30): error C2059: 構文エラー: ')'
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(9,1): error C2447: '{': 対応する関数ヘッダーがありません (旧形式の仮引数リスト?)
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(17,14): error C2601: 'Player::update': ローカル関数の定義が正しくありません。
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(13,1):
+      この行に含まれる '{' に対応するものがありません
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(37,14): error C2601: 'Player::shoot': ローカル関数の定義が正しくありません。
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(13,1):
+      この行に含まれる '{' に対応するものがありません
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(45,14): error C2601: 'Player::render': ローカル関数の定義が正しくありません。
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(13,1):
+      この行に含まれる '{' に対応するものがありません
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(60,14): error C2601: 'Player::renderSleep': ローカル関数の定義が正しくありません。
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(13,1):
+      この行に含まれる '{' に対応するものがありません
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(69,14): error C2601: 'Player::defenseHit': ローカル関数の定義が正しくありません。
+      C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(13,1):
+      この行に含まれる '{' に対応するものがありません
+  
+C:\Users\koyan\source\repos\sample2\RaylibTemplate\src\Player.cpp(70,1): error C1075: '{': 一致するトークンが見つかりませんでした
+  コードを生成中...

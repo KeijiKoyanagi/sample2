@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\EnemyBullet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|solutionrelative:src\\EnemyBullet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\PlayerBullet.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|solutionrelative:src\\PlayerBullet.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\EnemyBullet.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|solutionrelative:src\\EnemyBullet.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\Game.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|solutionrelative:src\\Game.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\object.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|solutionrelative:src\\object.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|solutionrelative:src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\PlayerBullet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|solutionrelative:src\\PlayerBullet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|solutionrelative:src\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\Enemy.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E79C8031-7101-4F95-A417-32B68068477A}|RaylibTemplate.vcxproj|solutionrelative:src\\Enemy.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EnemyBullet.hpp",
+              "DocumentMoniker": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\EnemyBullet.hpp",
+              "RelativeDocumentMoniker": "src\\EnemyBullet.hpp",
+              "ToolTip": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\EnemyBullet.hpp",
+              "RelativeToolTip": "src\\EnemyBullet.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T06:36:59.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Game.hpp",
+              "DocumentMoniker": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\Game.hpp",
+              "RelativeDocumentMoniker": "src\\Game.hpp",
+              "ToolTip": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\Game.hpp",
+              "RelativeToolTip": "src\\Game.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T06:36:36.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlayerBullet.cpp",
+              "DocumentMoniker": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\PlayerBullet.cpp",
+              "RelativeDocumentMoniker": "src\\PlayerBullet.cpp",
+              "ToolTip": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\PlayerBullet.cpp",
+              "RelativeToolTip": "src\\PlayerBullet.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-03T06:21:58.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerBullet.hpp",
+              "DocumentMoniker": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\PlayerBullet.hpp",
+              "RelativeDocumentMoniker": "src\\PlayerBullet.hpp",
+              "ToolTip": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\PlayerBullet.hpp",
+              "RelativeToolTip": "src\\PlayerBullet.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-03T06:21:44.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnemyBullet.cpp",
+              "DocumentMoniker": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\EnemyBullet.cpp",
+              "RelativeDocumentMoniker": "src\\EnemyBullet.cpp",
+              "ToolTip": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\EnemyBullet.cpp",
+              "RelativeToolTip": "src\\EnemyBullet.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-03T06:21:38.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Enemy.hpp",
+              "DocumentMoniker": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\Enemy.hpp",
+              "RelativeDocumentMoniker": "src\\Enemy.hpp",
+              "ToolTip": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\Enemy.hpp",
+              "RelativeToolTip": "src\\Enemy.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-03T06:17:36.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Enemy.cpp",
+              "DocumentMoniker": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\Enemy.cpp",
+              "RelativeDocumentMoniker": "src\\Enemy.cpp",
+              "ToolTip": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\Enemy.cpp",
+              "RelativeToolTip": "src\\Enemy.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-03T06:17:31.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "object.hpp",
+              "DocumentMoniker": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\object.hpp",
+              "RelativeDocumentMoniker": "src\\object.hpp",
+              "ToolTip": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\object.hpp",
+              "RelativeToolTip": "src\\object.hpp",
+              "ViewState": "AgIAAEYAAAAAAAAAAADwv0gAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-03T06:17:19.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\main.cpp",
+              "RelativeDocumentMoniker": "src\\main.cpp",
+              "ToolTip": "C:\\Users\\koyan\\source\\repos\\sample2\\RaylibTemplate\\src\\main.cpp",
+              "RelativeToolTip": "src\\main.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-03T06:14:10.265Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
